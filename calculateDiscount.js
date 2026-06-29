@@ -6,9 +6,9 @@ function calculateDiscount(price, membership) {
   let discountRate = 0;
 
   if (membership === 'gold') {
-    discountRate = 0.2;
+    discountRate = 0.85;
   } else if (membership === 'silver') {
-    discountRate = 0.1;
+    discountRate = 0.9;
   }
 
   const discountedPrice = price * (1 - discountRate);
